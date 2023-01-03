@@ -7,3 +7,5 @@ The "zoom" button is the first button in the second section of the top bar. Clic
 ## Pan
 
 The "pan" button is the second button in the second section of the top bar. Clicking it changes the graph to pan mode, allowing the pan the graph by clicking and dragging.
+
+Right clicking ....
