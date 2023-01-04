@@ -15,3 +15,27 @@ Command: savgol
 The following button, "box average", calculates the box average of the selected file(s). _ The box average is _
 
 Command: boxav
+
+## Math
+
+### Derivative
+
+The "f'" button, located under the math tab, calculates the derivative of the selected graph using ?. Multiple graphs may be selected.
+
+### Square
+
+The "f^2" button returns the square of the selected graph.
+
+### Absolute Value
+
+The "|f|" button returns the absolute value of the selected graph.
+
+### Natural Logarithm
+
+The "ln f" button returns the natural logarithm of the selected graph.
+
+## Operations
+
+
+
+## Miscellaneous
