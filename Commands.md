@@ -12,3 +12,4 @@
 | `saveimage` | saves a snapshot of the graph |
 | `settings` | opens the settings tab |
 | `savgol` | performs a savgol filter on selected file(s) <br /> <br /> **Options:** <br /> `-polyorder` integer following specifies the polynomial order used to fit the data. Defaults to 3. <br /> `-winlen` integer following specifies the window length passed to savgol function. Defaults to 53. |
+| `derivative` | <br /> <br /> **Options:** <br /> `-order` integer following specifies the order of the derivative. In other words, how many times dy/dx is calculated. Defaults to 1. |
