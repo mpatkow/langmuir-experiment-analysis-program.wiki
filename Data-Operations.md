@@ -14,7 +14,7 @@ Command: savgol
 
 The following button, "box average", calculates the box average of the selected file(s). _ The box average is _
 
-![equation](http://latex.codecogs.com/gif.latex?O_t%3D%5Ctext%20%7B%20Onset%20event%20at%20time%20bin%20%7D%20t)
+![equation](https://latex.codecogs.com/svg.image?1&plus;1)
 
 Command: boxav
 
