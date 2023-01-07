@@ -22,3 +22,4 @@
 | `average` | averages the selected file(s) |
 | `ln` | takes the natural logarithm of the selected file(s) |
 | `trim` | trims the selected graph between the cursors |
+| `hide` | toggles the selected graph(s) between visible and hidden |
