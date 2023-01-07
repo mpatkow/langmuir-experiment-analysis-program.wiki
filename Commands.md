@@ -17,3 +17,4 @@
 | `abs` | returns the absolute value of each element; (x,y) becomes (x, \|y\|) |
 | `rescale` | rescales the graph as specified by the [button's documentation](https://github.com/Theallpro1/langmuir-experiment-analysis-program/wiki/Navigating-the-Graph#rescale)|
 | `isat` | performs the same function as the basic isat button |
+| `boxav` | calculates the box average of the selected data |
