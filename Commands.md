@@ -6,3 +6,5 @@
 |---|---|
 | `explorer` | opens the system's file browser allowing the user to import file(s) to program |
 | `delete` | removes the selected file(s) from the program |
+| `zoom` | sets the graph to zoom mode |
+| `pan` | sets the graph to pan mode |
