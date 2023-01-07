@@ -11,4 +11,4 @@
 | `save` | saves the raw graph data |
 | `saveimage` | saves a snapshot of the graph |
 | `settings` | opens the settings tab |
-| `**savgol**` | performs a savgol filter on selected file(s) <br /> **Options** <br />  |
+| `savgol` | performs a savgol filter on selected file(s) <br /> **Options** <br />  |
