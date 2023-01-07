@@ -12,7 +12,7 @@ Command: savgol
 
 ### Box Average
 
-The following button, "box average", calculates the box average of the selected file(s). _ The box average is _
+The following button, "box average", calculates the box average of the selected file(s). The box average is the average of each element and its neighbors. The first and last elements remain constant:
 
 ![equation](https://latex.codecogs.com/svg.image?y_i%20=%20%5Cfrac%7B1%7D%7B3%7D%5Csum%20%20(y_%7Bi-1%7D%20&plus;%20y_i%20&plus;%20y_%7Bi&plus;1%7D))
 
