@@ -10,3 +10,4 @@
 | `pan` | sets the graph to pan mode |
 | `save` | saves the raw graph data |
 | `saveimage` | saves a snapshot of the graph |
+| `settings` | opens the settings tab |
