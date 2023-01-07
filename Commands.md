@@ -19,3 +19,4 @@
 | `isat` | performs the same function as the basic isat button |
 | `boxav` | calculates the box average of the selected data |
 | `spline` | performs a spline on the data <br /> <br /> **Options:** <br /> `-p` integer following specifies number of points. Defaults to 1000. |
+| `average` | averages the selected file(s) |
