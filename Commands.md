@@ -18,3 +18,4 @@
 | `rescale` | rescales the graph as specified by the [button's documentation](https://github.com/Theallpro1/langmuir-experiment-analysis-program/wiki/Navigating-the-Graph#rescale)|
 | `isat` | performs the same function as the basic isat button |
 | `boxav` | calculates the box average of the selected data |
+| `spline` | performs a spline on the data <br /> <br /> **Options:** <br /> `-p` integer following specifies number of points. Defaults to 1000. |
