@@ -8,3 +8,5 @@
 | `delete` | removes the selected file(s) from the program |
 | `zoom` | sets the graph to zoom mode |
 | `pan` | sets the graph to pan mode |
+| `save` | saves the raw graph data |
+| `saveimage` | saves a snapshot of the graph |
