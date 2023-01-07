@@ -21,3 +21,4 @@
 | `spline` | performs a spline on the data <br /> <br /> **Options:** <br /> `-p` integer following specifies number of points. Defaults to 1000. |
 | `average` | averages the selected file(s) |
 | `ln` | takes the natural logarithm of the selected file(s) |
+| `trim` | trims the selected graph between the cursors |
