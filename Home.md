@@ -17,6 +17,10 @@ For help on selecting specific graphs, section 3 in the graph above:
 
 [selecting graphs](https://github.com/Theallpro1/langmuir-experiment-analysis-program/wiki/File-Selection)
 
+For help on data operations, section 4 in the graph above:
+
+[data operations](https://github.com/Theallpro1/langmuir-experiment-analysis-program/wiki/Data-Operations)
+
 For help on the cursor menu, section 5 in the graph above:
 
 [cursors](https://github.com/Theallpro1/langmuir-experiment-analysis-program/wiki/Cursors)
