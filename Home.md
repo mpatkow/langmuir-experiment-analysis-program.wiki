@@ -24,3 +24,7 @@ For help on data operations, section 4 in the graph above:
 For help on the cursor menu, section 5 in the graph above:
 
 [cursors](https://github.com/Theallpro1/langmuir-experiment-analysis-program/wiki/Cursors)
+
+For help on the console and commands, section 6 in the graph above:
+
+[console & commands](https://github.com/Theallpro1/langmuir-experiment-analysis-program/wiki/Commands)
