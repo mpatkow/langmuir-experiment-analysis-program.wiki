@@ -13,6 +13,10 @@ For help on the right section of the top bar, section 2 in the graph above:
 
 [navigating the graph](https://github.com/Theallpro1/langmuir-experiment-analysis-program/wiki/Navigating-the-Graph)
 
-For help on the cursor menu, section in the graph above:
+For help on selecting specific graphs, section 3 in the graph above:
+
+[selecting graphs](https://github.com/Theallpro1/langmuir-experiment-analysis-program/wiki/File-Selection)
+
+For help on the cursor menu, section 5 in the graph above:
 
 [cursors](https://github.com/Theallpro1/langmuir-experiment-analysis-program/wiki/Cursors)
