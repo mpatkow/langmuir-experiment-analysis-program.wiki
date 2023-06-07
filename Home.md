@@ -12,3 +12,7 @@ For help on the left section of the top bar, section 1 in the graph above:
 For help on the right section of the top bar, section 2 in the graph above:
 
 [navigating the graph](https://github.com/Theallpro1/langmuir-experiment-analysis-program/wiki/Navigating-the-Graph)
+
+For help on the cursor menu, section in the graph above:
+
+[cursors](https://github.com/Theallpro1/langmuir-experiment-analysis-program/wiki/Cursors)
