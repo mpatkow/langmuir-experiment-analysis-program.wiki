@@ -16,7 +16,7 @@ The "lin/log" button toggles the graph's y-axis from linear to logarithmic mode.
 
 ## Legend
 
-The "legend" button toggles the graph legend. **This feature displays the full pathname of the graph. Will be fixed soon.**
+The "legend" button toggles the graph legend, displaying the graph(s) names.
 
 ## Rescale
 
