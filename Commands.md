@@ -1,3 +1,5 @@
+**Currently Disabled**
+
 ## Command Format
 
 ## Command List
